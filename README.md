@@ -2,6 +2,8 @@
 
 Reusable chatbot pipeline framework with Socket.IO — guards, enrichers, dispatchers, session store, and name gate. Bring your own AI.
 
+> Built for [YuAskMe](https://yuask.me) — the AI chatbot platform for businesses.
+
 ## What is this?
 
 `@yuaskme/chatbot-sdk` is a **backend pipeline framework** for building real-time AI chatbots on top of Socket.IO. It gives you a structured, composable way to handle the full lifecycle of a chat message — from the moment a customer sends it to the moment the AI response reaches them — without dictating which AI provider you use, which database you store data in, or how your business logic works.
@@ -511,4 +513,4 @@ Open http://localhost:5173, click the chat button in the bottom-right corner, an
 
 ## License
 
-ISC
+ISC — Developed by [Sherwin Ocubillo](https://yuask.me)
