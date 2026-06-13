@@ -1,0 +1,36 @@
+{
+  "name": "@yuaskme/chatbot-sdk",
+  "version": "1.0.1",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "description": "Reusable chatbot pipeline framework — guards, dispatchers, enrichers, session store, Socket.IO wiring",
+  "keywords": [
+    "chatbot",
+    "socket.io",
+    "pipeline",
+    "guards",
+    "dispatchers"
+  ],
+  "license": "ISC",
+  "author": "Sherwin Ocubillo <sherwin.ocubillo@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yuaskme/chatbot-sdk.git"
+  },
+  "files": [
+    "index.js",
+    "src/"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "peerDependencies": {
+    "socket.io": ">=4.0.0"
+  },
+  "devDependencies": {
+    "socket.io": "^4.8.3"
+  }
+}

@@ -1,0 +1,12 @@
+node_modules/
+examples/node_modules/
+examples/react/node_modules/
+
+*.log
+npm-debug.log*
+
+.env
+.env.*
+!.env.example
+
+.DS_Store
