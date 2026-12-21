@@ -10,6 +10,10 @@ This directory contains **two separate npm packages**:
 - The SDK itself at the repo root (`package.json` name `@yuaskme/chatbot-sdk`).
 - `examples/` — a standalone Express/Socket.IO demo backend, and `examples/react/` — a standalone Vite React demo frontend (the actual embeddable widget reference implementation). Each has its own `package.json`/`node_modules` and is not part of the published package.
 
+**Where docs go:** feature, architecture and ops docs go in the sibling `yuaskme-docs` repo, not in this
+repo. Keep here only what has to sit next to the code: this `CLAUDE.md` and `README.md` (the package's
+npm readme).
+
 ## Commands
 
 There are **no build, lint, or test scripts** for the SDK itself — it is plain, unbundled ESM JavaScript (`"type": "module"`), published to npm as-is via the `files` field (`index.js`, `src/`). There is no bundler config (no webpack/rollup/vite/esbuild) at the package root and no test runner configured. When asked to "build" or "test" the SDK, there is nothing to run — verify changes by reading/tracing the code or by running the example server.
