@@ -34,7 +34,7 @@ export function createSessionStore() {
         // Customer display name (collected via name gate or nameChangeGuard)
         userName:        new Map(),
 
-        // Workspace / business identifier (set during context load)
+        // Workspace identifier (set during context load)
         identifiers:     new Map(),
 
         // Active transaction / order ID
